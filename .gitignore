@@ -1,0 +1,15 @@
+node_modules/
+npm-debug.log
+
+# Playwright artifacts
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/screenshots/
+
+# DB files generated at runtime
+data/seeders/db/*.sqlite
+
+# Env secrets
+.env
+.env.local
